@@ -1,0 +1,149 @@
+body {
+    font-family: 'Verdana', Geneva, Tahoma, sans-serif;
+    text-align: center;
+    background-color: #0d0d2b; /* dark blue/purple */
+    color: #f0f0f0;
+}
+
+hr {
+    width: 500px;
+    border-color: #444;
+}
+
+#board {
+    width: 384px;
+    height: 384px;
+    background-color: #1a1a3d; /* deep purple-blue */
+    border: 6px solid #3a3a6f;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 10px;
+}
+
+.tile {
+    width: 90px;
+    height: 90px;
+    border: 3px solid #2f2f5f;
+    font-size: 40px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    color: #fff;
+    text-shadow: 0 0 6px #fff;
+    transition: all 0.2s ease;
+}
+
+/* Neon Cyberpunk Tiles */
+.x2 {
+    background-color: #1a1aff;
+    box-shadow: 0 0 5px #1a1aff;
+}
+
+.x4 {
+    background-color: #00ffff;
+    box-shadow: 0 0 5px #00ffff;
+}
+
+.x8 {
+    background-color: #ff00ff;
+    box-shadow: 0 0 5px #ff00ff;
+}
+
+.x16 {
+    background-color: #ff007f;
+    box-shadow: 0 0 5px #ff007f;
+}
+
+.x32 {
+    background-color: #ff1a1a;
+    box-shadow: 0 0 5px #ff1a1a;
+}
+
+.x64 {
+    background-color: #ff8c00;
+    box-shadow: 0 0 5px #ff8c00;
+}
+
+.x128 {
+    background-color: #8c00ff;
+    box-shadow: 0 0 5px #8c00ff;
+}
+
+.x256 {
+    background-color: #00ff8c;
+    box-shadow: 0 0 5px #00ff8c;
+}
+
+.x512 {
+    background-color: #ff008c;
+    box-shadow: 0 0 5px #ff008c;
+}
+
+.x1024 {
+    background-color: #00ffff;
+    box-shadow: 0 0 15px #00ffff;
+}
+
+.x2048 {
+    background-color: #ff1aff;
+    box-shadow: 0 0 15px #ff1aff;
+}
+
+.x4096 {
+    background-color: #ff4c00;
+    box-shadow: 0 0 15px #ff4c00;
+}
+
+.x8192 {
+    background-color: #00ff4c;
+    box-shadow: 0 0 15px #00ff4c;
+}
+
+/* Game over popup in cyberpunk style */
+#game-over {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10,10,40,0.85);
+    z-index: 100;
+    justify-content: center;
+    align-items: center;
+}
+
+#game-over-content {
+    background-color: #11113f;
+    padding: 30px 40px;
+    border-radius: 12px;
+    text-align: center;
+    border: 3px solid #4444ff;
+    box-shadow: 0 0 20px #4444ff;
+    color: #fff;
+}
+
+#game-over-content h2 {
+    color: #ff1aff;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px #ff1aff;
+}
+
+#game-over-content button {
+    background-color: #2f2fff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 0 8px #2f2fff;
+}
+
+#game-over-content button:hover {
+    background-color: #4c4cff;
+    box-shadow: 0 0 12px #4c4cff;
+}
